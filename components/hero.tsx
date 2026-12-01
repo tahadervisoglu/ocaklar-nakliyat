@@ -26,6 +26,9 @@ export function Hero() {
           {/* Left content */}
           <div className="space-y-4 pt-4">
             <h1 className="text-4xl lg:text-5xl font-bold text-[#1d3557] leading-tight text-balance">
+              <span className="block text-base lg:text-lg font-semibold uppercase tracking-wider text-[#e63946] mb-2">
+                Ocaklar Nakliyat
+              </span>
               Şehirler Arası Nakliyat ihtiyaçlarınıza; <span className="text-[#e63946]">Tam Kurumsal Çözümler</span>
             </h1>
 
@@ -54,7 +57,7 @@ export function Hero() {
               {/* Image fills the entire circle */}
               <Image
                 src="/images/hero-truck.png"
-                alt="Mercedes Truck"
+                alt="Ocaklar Nakliyat şehirler arası nakliyat kamyonu"
                 width={800}
                 height={800}
                 className="w-full h-full object-cover"

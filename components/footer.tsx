@@ -20,6 +20,15 @@ export function Footer() {
           >
             VektorSoft
           </a>{" "}
+          ve{" "}
+          <a
+            href="https://reliftyazilim.com"
+            target="_blank"
+            rel="noopener"
+            className="underline underline-offset-2 transition-colors hover:text-white"
+          >
+            Relift Yazılım
+          </a>{" "}
           tarafından hazırlandı.
         </p>
       </div>
